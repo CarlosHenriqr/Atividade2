@@ -1,0 +1,69 @@
+# ======================
+# NODE MODULES
+# ======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ======================
+# ENV FILES
+# ======================
+.env
+.env.*
+!.env.example
+
+# ======================
+# LOGS
+# ======================
+logs/
+*.log
+
+# ======================
+# OS FILES
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# IDE / EDITOR
+# ======================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ======================
+# BUILD / DIST
+# ======================
+dist/
+build/
+coverage/
+
+# ======================
+# EXPO / REACT NATIVE
+# ======================
+.expo/
+.expo-shared/
+web-build/
+
+# Android
+android/
+*.keystore
+
+# iOS
+ios/
+*.xcworkspace
+*.xcuserdata
+*.xcodeproj
+
+# ======================
+# TEMP FILES
+# ======================
+tmp/
+temp/
+
+# ======================
+# CACHE
+# ======================
+.cache/
